@@ -1,0 +1,14 @@
+{
+	"hash": "d41d8cd98f00b204e9800998ecf8427e",
+	"updated": "2026-04-14T20:11:29.1054181-03:00",
+	"installedModules": {
+		"https://github.com/viniciussanchez/bcrypt": {
+			"name": "bcrypt",
+			"version": "1.0.9",
+			"hash": "502eeb9ac8eea6232d296dbf3a911406",
+			"artifacts": {},
+			"failed": false,
+			"changed": false
+		}
+	}
+}
